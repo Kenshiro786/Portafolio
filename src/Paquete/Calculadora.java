@@ -3,7 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
 package Paquete;
-
+// notas, este proyecto me está costando mi salud mental 
 /**
  *
  * @author joseignacioperezpasini
@@ -20,6 +20,14 @@ public class Calculadora extends javax.swing.JFrame {
     public Calculadora() {
         initComponents();
         this.setLocationRelativeTo(null);
+        jButton20.setText(",");
+
+// AGREGA ESTO:
+jButton20.addActionListener(new java.awt.event.ActionListener() {
+    public void actionPerformed(java.awt.event.ActionEvent evt) {
+        jButton20ActionPerformed(evt);
+    }
+});
     }
 
     /**
@@ -34,24 +42,30 @@ public class Calculadora extends javax.swing.JFrame {
         jPanel1 = new javax.swing.JPanel();
         jButton2 = new javax.swing.JButton();
         jPanel2 = new javax.swing.JPanel();
+        Casilla = new javax.swing.JLabel();
         jButton1 = new javax.swing.JButton();
         jButton3 = new javax.swing.JButton();
         jButton4 = new javax.swing.JButton();
         jButton5 = new javax.swing.JButton();
-        jButton6 = new javax.swing.JButton();
-        jButton7 = new javax.swing.JButton();
-        jButton8 = new javax.swing.JButton();
+        bton7 = new javax.swing.JButton();
+        bton8 = new javax.swing.JButton();
+        bton9 = new javax.swing.JButton();
         jButton9 = new javax.swing.JButton();
-        jButton10 = new javax.swing.JButton();
-        jButton11 = new javax.swing.JButton();
-        jButton12 = new javax.swing.JButton();
-        jButton14 = new javax.swing.JButton();
-        jButton15 = new javax.swing.JButton();
-        jButton16 = new javax.swing.JButton();
+        bton4 = new javax.swing.JButton();
+        bton5 = new javax.swing.JButton();
+        bton6 = new javax.swing.JButton();
+        bton1 = new javax.swing.JButton();
+        bton2 = new javax.swing.JButton();
+        bton3 = new javax.swing.JButton();
         jButton17 = new javax.swing.JButton();
-        jButton18 = new javax.swing.JButton();
-        jButton20 = new javax.swing.JButton();
-        casilla = new javax.swing.JLabel();
+        bton0 = new javax.swing.JButton();
+        try {
+            jButton20 =(javax.swing.JButton)java.beans.Beans.instantiate(getClass().getClassLoader(), "Paquete.Calculadora_jButton20");
+        } catch (ClassNotFoundException e) {
+            e.printStackTrace();
+        } catch (java.io.IOException e) {
+            e.printStackTrace();
+        }
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -69,6 +83,11 @@ public class Calculadora extends javax.swing.JFrame {
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         jPanel2.setBackground(new java.awt.Color(204, 255, 255));
+
+        Casilla.setBackground(new java.awt.Color(255, 255, 255));
+        Casilla.setHorizontalAlignment(javax.swing.SwingConstants.RIGHT);
+        Casilla.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 51, 153)));
+        Casilla.setOpaque(true);
 
         jButton1.setText("C");
         jButton1.addActionListener(new java.awt.event.ActionListener() {
@@ -92,30 +111,31 @@ public class Calculadora extends javax.swing.JFrame {
         });
 
         jButton5.setText("/");
+        jButton5.setToolTipText("");
         jButton5.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButton5ActionPerformed(evt);
             }
         });
 
-        jButton6.setText("7");
-        jButton6.addActionListener(new java.awt.event.ActionListener() {
+        bton7.setText("7");
+        bton7.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton6ActionPerformed(evt);
+                bton7ActionPerformed(evt);
             }
         });
 
-        jButton7.setText("8");
-        jButton7.addActionListener(new java.awt.event.ActionListener() {
+        bton8.setText("8");
+        bton8.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton7ActionPerformed(evt);
+                bton8ActionPerformed(evt);
             }
         });
 
-        jButton8.setText("9");
-        jButton8.addActionListener(new java.awt.event.ActionListener() {
+        bton9.setText("9");
+        bton9.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton8ActionPerformed(evt);
+                bton9ActionPerformed(evt);
             }
         });
 
@@ -126,45 +146,45 @@ public class Calculadora extends javax.swing.JFrame {
             }
         });
 
-        jButton10.setText("4");
-        jButton10.addActionListener(new java.awt.event.ActionListener() {
+        bton4.setText("4");
+        bton4.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton10ActionPerformed(evt);
+                bton4ActionPerformed(evt);
             }
         });
 
-        jButton11.setText("5");
-        jButton11.addActionListener(new java.awt.event.ActionListener() {
+        bton5.setText("5");
+        bton5.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton11ActionPerformed(evt);
+                bton5ActionPerformed(evt);
             }
         });
 
-        jButton12.setText("6");
-        jButton12.addActionListener(new java.awt.event.ActionListener() {
+        bton6.setText("6");
+        bton6.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton12ActionPerformed(evt);
+                bton6ActionPerformed(evt);
             }
         });
 
-        jButton14.setText("1");
-        jButton14.addActionListener(new java.awt.event.ActionListener() {
+        bton1.setText("1");
+        bton1.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton14ActionPerformed(evt);
+                bton1ActionPerformed(evt);
             }
         });
 
-        jButton15.setText("2");
-        jButton15.addActionListener(new java.awt.event.ActionListener() {
+        bton2.setText("2");
+        bton2.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton15ActionPerformed(evt);
+                bton2ActionPerformed(evt);
             }
         });
 
-        jButton16.setText("3");
-        jButton16.addActionListener(new java.awt.event.ActionListener() {
+        bton3.setText("3");
+        bton3.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton16ActionPerformed(evt);
+                bton3ActionPerformed(evt);
             }
         });
 
@@ -175,26 +195,21 @@ public class Calculadora extends javax.swing.JFrame {
             }
         });
 
-        jButton18.setText("0");
-        jButton18.addActionListener(new java.awt.event.ActionListener() {
+        bton0.setText("0");
+        bton0.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton18ActionPerformed(evt);
+                bton0ActionPerformed(evt);
             }
         });
-
-        jButton20.setText(",");
-
-        casilla.setBackground(new java.awt.Color(255, 255, 255));
-        casilla.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 51, 255)));
-        casilla.setOpaque(true);
 
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
         jPanel2.setLayout(jPanel2Layout);
         jPanel2Layout.setHorizontalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel2Layout.createSequentialGroup()
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel2Layout.createSequentialGroup()
+                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(Casilla, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.PREFERRED_SIZE, 230, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGroup(javax.swing.GroupLayout.Alignment.LEADING, jPanel2Layout.createSequentialGroup()
                         .addGap(7, 7, 7)
                         .addComponent(jButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
@@ -203,46 +218,46 @@ public class Calculadora extends javax.swing.JFrame {
                         .addComponent(jButton3, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(18, 18, 18)
                         .addComponent(jButton4, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(jPanel2Layout.createSequentialGroup()
+                    .addGroup(javax.swing.GroupLayout.Alignment.LEADING, jPanel2Layout.createSequentialGroup()
                         .addContainerGap()
                         .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jButton6, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jButton10, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addComponent(bton7, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(bton4, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                             .addGroup(jPanel2Layout.createSequentialGroup()
-                                .addComponent(jButton7, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(bton8, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                .addComponent(jButton8, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addComponent(bton9, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
                             .addGroup(jPanel2Layout.createSequentialGroup()
-                                .addComponent(jButton11, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(bton5, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                .addComponent(jButton12, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                .addComponent(bton6, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)))
                         .addGap(18, 18, 18)
                         .addComponent(jButton9, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(jPanel2Layout.createSequentialGroup()
+                    .addGroup(javax.swing.GroupLayout.Alignment.LEADING, jPanel2Layout.createSequentialGroup()
                         .addContainerGap()
                         .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(jPanel2Layout.createSequentialGroup()
-                                .addComponent(jButton14, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(bton1, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                .addComponent(jButton15, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(bton2, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                .addComponent(jButton16, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addComponent(bton3, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
                             .addGroup(jPanel2Layout.createSequentialGroup()
-                                .addComponent(jButton18, javax.swing.GroupLayout.PREFERRED_SIZE, 94, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(bton0, javax.swing.GroupLayout.PREFERRED_SIZE, 94, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(18, 18, 18)
                                 .addComponent(jButton20, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)))
                         .addGap(18, 18, 18)
                         .addComponent(jButton17, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addContainerGap(11, Short.MAX_VALUE))
-            .addComponent(casilla, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel2Layout.createSequentialGroup()
-                .addComponent(casilla, javax.swing.GroupLayout.PREFERRED_SIZE, 55, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addContainerGap()
+                .addComponent(Casilla, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(18, 18, 18)
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(jButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
@@ -252,26 +267,26 @@ public class Calculadora extends javax.swing.JFrame {
                 .addGap(18, 18, 18)
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(jButton9, javax.swing.GroupLayout.PREFERRED_SIZE, 90, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jButton8, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(bton9, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addGroup(jPanel2Layout.createSequentialGroup()
                         .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(jButton6, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jButton7, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addComponent(bton7, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(bton8, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(jButton10, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jButton11, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jButton12, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                            .addComponent(bton4, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(bton5, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(bton6, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE))))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(jPanel2Layout.createSequentialGroup()
                         .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(jButton14, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jButton15, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jButton16, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addComponent(bton1, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(bton2, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(bton3, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(jButton18, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(bton0, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(jButton20, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)))
                     .addComponent(jButton17, javax.swing.GroupLayout.PREFERRED_SIZE, 87, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addContainerGap(67, Short.MAX_VALUE))
@@ -292,78 +307,102 @@ public class Calculadora extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
-           this.primernumero=Float.parseFloat(this.casilla.getText());
-        this.operador="*";
-        this.casilla.setText('' '');
+        this.primernumero=Float.parseFloat(this.Casilla.getText());
+        this.operador="+";
+        this.Casilla.setText(" ");
     }//GEN-LAST:event_jButton3ActionPerformed
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-        this.casilla.setText(" ");
+        this.Casilla.setText(" ");
     }//GEN-LAST:event_jButton1ActionPerformed
 
-    private void jButton11ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton11ActionPerformed
-     this.casilla.setText(this.casilla.getText()+"5");
-    }//GEN-LAST:event_jButton11ActionPerformed
+    private void bton5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bton5ActionPerformed
+     this.Casilla.setText(this.Casilla.getText()+"5");
+    }//GEN-LAST:event_bton5ActionPerformed
 
-    private void jButton7ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton7ActionPerformed
-     this.casilla.setText(this.casilla.getText()+"8");
-    }//GEN-LAST:event_jButton7ActionPerformed
+    private void bton8ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bton8ActionPerformed
+     this.Casilla.setText(this.Casilla.getText()+"8");
+    }//GEN-LAST:event_bton8ActionPerformed
 
-    private void jButton18ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton18ActionPerformed
-        this.casilla.setText(this.casilla.getText()+"0");
-    }//GEN-LAST:event_jButton18ActionPerformed
+    private void bton0ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bton0ActionPerformed
+        this.Casilla.setText(this.Casilla.getText()+"0");
+    }//GEN-LAST:event_bton0ActionPerformed
 
-    private void jButton14ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton14ActionPerformed
-     this.casilla.setText(this.casilla.getText()+"1");
-    }//GEN-LAST:event_jButton14ActionPerformed
+    private void bton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bton1ActionPerformed
+     this.Casilla.setText(this.Casilla.getText()+"1");
+    }//GEN-LAST:event_bton1ActionPerformed
 
-    private void jButton15ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton15ActionPerformed
-     this.casilla.setText(this.casilla.getText()+"2");
-    }//GEN-LAST:event_jButton15ActionPerformed
+    private void bton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bton2ActionPerformed
+     this.Casilla.setText(this.Casilla.getText()+"2");
+    }//GEN-LAST:event_bton2ActionPerformed
 
-    private void jButton16ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton16ActionPerformed
-     this.casilla.setText(this.casilla.getText()+"3");
-    }//GEN-LAST:event_jButton16ActionPerformed
+    private void bton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bton3ActionPerformed
+     this.Casilla.setText(this.Casilla.getText()+"3");
+    }//GEN-LAST:event_bton3ActionPerformed
 
-    private void jButton10ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton10ActionPerformed
-     this.casilla.setText(this.casilla.getText()+"4");
-    }//GEN-LAST:event_jButton10ActionPerformed
+    private void bton4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bton4ActionPerformed
+     this.Casilla.setText(this.Casilla.getText()+"4");
+    }//GEN-LAST:event_bton4ActionPerformed
 
-    private void jButton12ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton12ActionPerformed
-      this.casilla.setText(this.casilla.getText()+"6");
-    }//GEN-LAST:event_jButton12ActionPerformed
+    private void bton6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bton6ActionPerformed
+      this.Casilla.setText(this.Casilla.getText()+"6");
+    }//GEN-LAST:event_bton6ActionPerformed
 
-    private void jButton6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton6ActionPerformed
-     this.casilla.setText(this.casilla.getText()+"7");
-    }//GEN-LAST:event_jButton6ActionPerformed
+    private void bton7ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bton7ActionPerformed
+     this.Casilla.setText(this.Casilla.getText()+"7");
+    }//GEN-LAST:event_bton7ActionPerformed
 
-    private void jButton8ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton8ActionPerformed
-      this.casilla.setText(this.casilla.getText()+"9"); // Accion de presionar y agregar el numero al panel
-    }//GEN-LAST:event_jButton8ActionPerformed
+    private void bton9ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bton9ActionPerformed
+      this.Casilla.setText(this.Casilla.getText()+"9"); // Accion de presionar y agregar el numero al panel
+    }//GEN-LAST:event_bton9ActionPerformed
 
     private void jButton9ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton9ActionPerformed
-        this.primernumero=Float.parseFloat(this.casilla.getText());
+        this.primernumero=Float.parseFloat(this.Casilla.getText());
         this.operador="+";
-        this.casilla.setText(" ");
+        this.Casilla.setText("");
     }//GEN-LAST:event_jButton9ActionPerformed
 
     private void jButton17ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton17ActionPerformed
-        this.segundonumero=Float.parseFloat(this.casilla.getText());
-        
-        switch(this.operador){
-            case "+":this.casilla.setText(Float.toString(this.primernumero+ this.segundonumero));
+        this.segundonumero = Float.parseFloat(this.Casilla.getText());
+    
+    switch(this.operador){
+        case "+": 
+            this.Casilla.setText(Float.toString(this.primernumero + this.segundonumero));
+            break;
+        case "-": 
+            this.Casilla.setText(Float.toString(this.primernumero - this.segundonumero));
+            break;
+        case "*": 
+            this.Casilla.setText(Float.toString(this.primernumero * this.segundonumero));
+            break;
+        case "/": 
+            if (this.segundonumero == 0) {
+                this.Casilla.setText("Error: Div 0");
+            } else {
+                this.Casilla.setText(Float.toString(this.primernumero / this.segundonumero));
+            }
+            break;
+                                               
     }//GEN-LAST:event_jButton17ActionPerformed
-
-    private void jButton4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton4ActionPerformed
-           this.primernumero=Float.parseFloat(this.casilla.getText());
-        this.operador="-";
-        this.casilla.setText(" ");
-    }//GEN-LAST:event_jButton4ActionPerformed
-
-    private void jButton5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton5ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jButton5ActionPerformed
     }
+    private void jButton4ActionPerformed(java.awt.event.ActionEvent evt) {                                         
+    // Guardamos el primer número y definimos el operador
+    this.primernumero = Float.parseFloat(this.Casilla.getText());
+    this.operador = "-";
+    this.Casilla.setText(""); // Limpiamos para el segundo número
+}
+    private void jButton5ActionPerformed(java.awt.event.ActionEvent evt) {                                         
+    this.primernumero = Float.parseFloat(this.Casilla.getText());
+    this.operador = "/";
+    this.Casilla.setText("");
+}
+   private void jButton20ActionPerformed(java.awt.event.ActionEvent evt) {
+    // Verificamos si la casilla YA tiene un punto. Si NO lo tiene (!), entramos.
+    if (!this.Casilla.getText().contains(".")) {
+        // Agregamos el punto a la casilla
+        this.Casilla.setText(this.Casilla.getText() + ".");
+    }
+}
     /**
      * @param args the command line arguments
      */
@@ -400,24 +439,24 @@ public class Calculadora extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel casilla;
+    private javax.swing.JLabel Casilla;
+    private javax.swing.JButton bton0;
+    private javax.swing.JButton bton1;
+    private javax.swing.JButton bton2;
+    private javax.swing.JButton bton3;
+    private javax.swing.JButton bton4;
+    private javax.swing.JButton bton5;
+    private javax.swing.JButton bton6;
+    private javax.swing.JButton bton7;
+    private javax.swing.JButton bton8;
+    private javax.swing.JButton bton9;
     private javax.swing.JButton jButton1;
-    private javax.swing.JButton jButton10;
-    private javax.swing.JButton jButton11;
-    private javax.swing.JButton jButton12;
-    private javax.swing.JButton jButton14;
-    private javax.swing.JButton jButton15;
-    private javax.swing.JButton jButton16;
     private javax.swing.JButton jButton17;
-    private javax.swing.JButton jButton18;
     private javax.swing.JButton jButton2;
     private javax.swing.JButton jButton20;
     private javax.swing.JButton jButton3;
     private javax.swing.JButton jButton4;
     private javax.swing.JButton jButton5;
-    private javax.swing.JButton jButton6;
-    private javax.swing.JButton jButton7;
-    private javax.swing.JButton jButton8;
     private javax.swing.JButton jButton9;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
